@@ -1,3 +1,7 @@
+[![PyPI](https://img.shields.io/pypi/v/meridianedge)](https://pypi.org/project/meridianedge/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![MCP](https://img.shields.io/badge/MCP-Compatible-blue)](https://modelcontextprotocol.io)
+
 # Meridian Edge MCP Server
 
 Query real-time prediction market consensus data directly from Claude and other AI assistants via the [Model Context Protocol](https://modelcontextprotocol.io).
@@ -98,6 +102,50 @@ Add the `meridian-edge` entry to `mcpServers`:
 ```
 
 Restart Claude Desktop. You'll see the Meridian Edge tools listed in Claude's tool panel.
+
+### Cursor IDE
+
+Add to `.cursor/mcp.json`:
+
+```json
+{
+  "meridian-edge": {
+    "command": "uvx",
+    "args": ["meridian-edge-mcp"]
+  }
+}
+```
+
+### Windsurf IDE
+
+Add to Windsurf MCP config:
+
+```json
+{
+  "meridian-edge": {
+    "command": "uvx",
+    "args": ["meridian-edge-mcp"]
+  }
+}
+```
+
+---
+
+## Try It Now
+
+Ask Claude:
+- "What's the prediction market consensus on the Lakers game?"
+- "Show me events where prediction markets disagree"
+- "What markets settled today?"
+
+Example response:
+```
+Lakers vs Celtics
+  Consensus: 62% (YES)
+  Sources: 5 regulated markets
+  Confidence: HIGH
+  Spread: 8.3%
+```
 
 ---
 
@@ -221,6 +269,18 @@ Use Meridian Edge consensus data directly inside major AI platforms — no code 
 - [AI Integrations](https://meridianedge.io/agents.html)
 - [Embeddable Widget](https://meridianedge.io/widget.html)
 - [Get Free API Key](https://meridianedge.io)
+
+---
+
+## Also Available On
+
+- **[ChatGPT GPT Store](https://chatgpt.com/g/g-69c5cf29be388191aeaaf3159cd41697-prediction-market-consensus)** — Ask ChatGPT about prediction markets
+- **[Google Gemini Gem](https://gemini.google.com/gem/1aSpfo0atq00TWFEjDJLytxzsnqTdqHjJ)** — Deep Research with prediction data
+- **[Python SDK](https://pypi.org/project/meridianedge/)** — `pip install meridianedge`
+- **[RapidAPI](https://rapidapi.com)** — REST API marketplace listing
+- **[Dashboard](https://meridianedge.io/dashboard.html)** — Free, no signup
+- **[API Docs](https://meridianedge.io/docs.html)** — Full endpoint reference
+- **[Free API Key](https://meridianedge.io)** — 100 calls/day, no credit card
 
 ---
 
