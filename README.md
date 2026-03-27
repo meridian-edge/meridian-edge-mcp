@@ -202,10 +202,23 @@ Source: Meridian Edge — meridianedge.io
 
 ---
 
+## AI Platform Integrations
+
+Use Meridian Edge consensus data directly inside major AI platforms — no code required:
+
+| Platform | Link | Notes |
+|----------|------|-------|
+| **ChatGPT** | [Open Custom GPT](https://chatgpt.com/g/g-69c5cf29be388191aeaaf3159cd41697-prediction-market-consensus) | No setup — just open and ask |
+| **Claude (this repo)** | [MCP install guide](https://github.com/meridian-edge/meridian-edge-mcp) | Claude Desktop / Cursor via MCP |
+| **Gemini** | [Open Gem](https://gemini.google.com/gem/1aSpfo0atq00TWFEjDJLytxzsnqTdqHjJ) | No setup — just open and ask |
+
+---
+
 ## Links
 
 - [Dashboard](https://meridianedge.io/dashboard.html) — free, no signup required
 - [API Documentation](https://meridianedge.io/docs.html)
+- [AI Integrations](https://meridianedge.io/agents.html)
 - [Embeddable Widget](https://meridianedge.io/widget.html)
 - [Get Free API Key](https://meridianedge.io)
 
